@@ -1,4 +1,3 @@
-# calc_Ta.py
 This program is used to calculate annealing temperatures (°C) for primer pairs using different ThermoFisher polymerases.
 
 ## Usage

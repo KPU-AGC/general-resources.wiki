@@ -3,7 +3,7 @@ This program is used to calculate annealing temperatures (°C) for primer pairs 
 ## Usage
 Usage syntax depends on whether the input is a single primer pair or a file containing a list of primer pairs.
 
-### Single primer pair input:
+### Single primer pair input
 
 This is intended for quick calculation of annealing temperature (°C) of a single primer pair. The following are the minimally required parameters and will print results to console. See below for optional parameters. 
 
@@ -11,7 +11,7 @@ This is intended for quick calculation of annealing temperature (°C) of a singl
         -f <forward primer sequence (5'-3')> \
         -r <reverse primer sequence (5'-3')> \
 
-### File input:
+### File input
 
 This is intended for a batched calculation of annealing temperatures (°C) across multiple primer pairs. The following are the minimally required parameters and will print results to console. See below for optional parameters. 
 

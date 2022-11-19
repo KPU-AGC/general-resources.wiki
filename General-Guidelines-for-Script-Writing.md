@@ -62,7 +62,7 @@ Regardless of cleverness, it is important that everything is properly commented 
 Verbosity can improve the readability of code. Try not to use single letter variables and be descriptive with variable naming and function naming. Again, use your discretion for what is appropriate. 
 
 ## Docstrings
-Docstrings are a special type of built-in string that can be accessed by the help() command in the terminal. Docstrings are the primary in-code method of documenting modules, classes, and functions. According to PEP 257, docstrings are 
+Docstrings are a special type of built-in string that can be accessed by the `help()` command in the terminal. Docstrings are the primary in-code method of documenting modules, classes, and functions. According to `PEP 257`, docstrings are 
  
 The module/script docstring needs to contain five components: 
 1.	Description of the module. Should not exceed a couple of sentences. Make note of any dependencies. 

@@ -10,8 +10,8 @@ This document is intended to provide the guidelines for writing scripts intended
 * [Functions, Type Hints, and Returns](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub#functions-type-hints-and-returns)
 * [Importing](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub#importing)
 * [Guidelines for Handling Exceptions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub#guidelines-for-handling-exceptions)
-* [argparse](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub#argparse)
-* [pathlib](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub#pathlib)
+* [`argparse`](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub#argparse)
+* [`pathlib`](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub#pathlib)
 
 ## Python Versions
 The target version of Python that we develop for the latest version of 3.11. The end of support for 3.11 is October 2025. Only change the version of Python if programs in your pipeline do not support 3.11. Ensure that any script that requires a different version of Python specifies it in the script docstring.

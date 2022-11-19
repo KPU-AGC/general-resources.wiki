@@ -19,16 +19,16 @@ The target version of Python that we develop for the latest version of 3.11. The
 
 ## Commonly Used Modules
 There are four modules in the standard library that are commonly used in the lab: 
-1.	argparse: argument handling for command-line applications
-2.	pathlib: OS-agnostic path handling library
-3.	csv: library for reading and writing delimited files
-4.	time: library for interacting with OS time
+1. `argparse`: argument handling for command-line applications
+2. `pathlib`: OS-agnostic path handling library
+3. `csv`: library for reading and writing delimited files
+4. `time`: library for interacting with OS time
  
 There are two third-party libraries that are commonly used: 
-1.	pandas: data analysis library
-2.	Biopython: library for handling sequencing and other biological data
+1. `pandas`: data analysis library
+2. `Biopython`: library for handling sequencing and other biological data
 
-Refer to the user guides and documentation for each of these libraries for more information on how to implement them in your own code. The only libraries that will be discussed in this guidelines document are argparse and pathlib, due to their ubiquity in most scripts and programs.
+Refer to the user guides and documentation for each of these libraries for more information on how to implement them in your own code. The only libraries that will be discussed in this guidelines document are `argparse` and `pathlib`, due to their ubiquity in most scripts and programs.
 
 ## Don't Be Too Clever; Focus on Readability
 The value of working in python is that the language is more readable than others. For transparency, focus on writing with readability in mind. This allows the code to be understood by non-programmers of the lab. We are not programmers; we are data scientists. This is most notable, apparently, with Erick's nested list comprehensions.

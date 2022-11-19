@@ -113,8 +113,8 @@ for person in spoons_owned.keys():
 What comments should be used for is providing context and explanation of the implementation of code that is more complex and difficult to understand. It is also recommended that comments are used to plan out code (e.g. writing pseudocode version of process). 
  
 Three comment tags are protected: 
-1.	TODO: indicates that there is a task that must be completed at that part of the code
-2.	FIXME, BUG: indicates specifically that there is a documented issue at that part of the code
+1. `TODO`: indicates that there is a task that must be completed at that part of the code
+2. `FIXME`, `BUG`: indicates specifically that there is a documented issue at that part of the code
 These tags should be placed at the site of where the changes need to be made. 
 Note that these tags are picked up by the code highlighter of Visual Studio Code. 
  
@@ -153,7 +153,7 @@ csv.writer(csv_file)
 ## Guidelines for Handling Exceptions
 When raising errors, try to use built-in exceptions rather than exceptions from modules. Something about the rationale that the error should be something that is caught at the level of written code rather than a deeper error that exists only in the module or something.
  
-Some thing about how you shouldn't try to raise SeqRecord errors if a built-in KeyError makes more sense?
+Some thing about how you shouldn't try to raise `SeqRecord` errors if a built-in `KeyError` makes more sense?
  
 #TODO: Finish this section
 

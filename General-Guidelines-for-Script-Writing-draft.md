@@ -14,7 +14,11 @@ This document is intended to provide the guidelines for writing scripts intended
 * [`pathlib`](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#pathlib)
 
 ## Python Versions
-The target version of Python that we develop for the latest version of 3.11. The end of support for 3.11 is October 2025. Only change the version of Python if programs in your pipeline do not support 3.11. Ensure that any script that requires a different version of Python specifies it in the script docstring.
+The target version of Python that we develop for the latest version of 3.11. This version of python includes improved error messages and reporting. In the cases of exceptions or errors, there is an underline to notate the location in the code line where the error occurred. 
+
+**The end of support for Python 3.11 is October 2025.**
+
+Only change the version of Python if programs in your pipeline do not support 3.11. Ensure that any script that requires a different version of Python specifies it in the script docstring.
 
 
 ## Commonly Used Modules
@@ -62,7 +66,7 @@ Regardless of cleverness, it is important that everything is properly commented 
 Verbosity can improve the readability of code. Try not to use single letter variables and be descriptive with variable naming and function naming. Again, use your discretion for what is appropriate. 
 
 ## Docstrings
-Docstrings are a special type of built-in string that can be accessed by the `help()` command in the terminal. Docstrings are the primary in-code method of documenting modules, classes, and functions. According to `PEP 257`, docstrings are 
+Docstrings are a special type of built-in string that can be accessed by the `help()` command in the terminal. Docstrings are the primary in-code method of documenting modules, classes, and functions. According to [`PEP 257`](https://peps.python.org/pep-0257/), docstrings are 
  
 The module/script docstring needs to contain five components: 
 1.	Description of the module. Should not exceed a couple of sentences. Make note of any dependencies. 
@@ -103,14 +107,14 @@ for i in x:
 ```
 #GOOD: BETTER NOMENCLATURE
 spoons_owned = {
-    'Bob':5,
-    'Sarah':6,
+    'Bob': 5,
+    'Sarah': 6,
 }
 for person in spoons_owned.keys():
     print(spoons_owned[person])
 ```
 
-What comments should be used for is providing context and explanation of the implementation of code that is more complex and difficult to understand. It is also recommended that comments are used to plan out code (e.g. writing pseudocode version of process). 
+What comments should be used for is providing context and explanation of the implementation of code that is more complex and difficult to understand. It is also recommended that comments are used to plan out code (e.g., writing pseudocode version of process). 
  
 Three comment tags are protected: 
 1. `TODO`: indicates that there is a task that must be completed at that part of the code
@@ -151,12 +155,7 @@ csv.writer(csv_file)
 ```
 
 ## Guidelines for Handling Exceptions
-When raising errors, try to use built-in exceptions rather than exceptions from modules. Something about the rationale that the error should be something that is caught at the level of written code rather than a deeper error that exists only in the module or something.
- 
-Some thing about how you shouldn't try to raise `SeqRecord` errors if a built-in `KeyError` makes more sense?
- 
-#TODO: Finish this section
-
+When raising errors, try to use built-in excceptions rather than custom exceptions or exceptions from modules. 
 
 ## argparse
 For CLI argument handling, use the argparse module. 

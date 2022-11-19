@@ -231,3 +231,7 @@ new_path.is_file()
 Refer to the following resources for additional information: 
 https://realpython.com/python-pathlib/
 https://docs.python.org/3/library/pathlib.html
+
+## Changelog
+* 1.0.1 (August 31 2022): Handling Exceptions
+* 1.0.0 (August 26 2022): Initial draft of document

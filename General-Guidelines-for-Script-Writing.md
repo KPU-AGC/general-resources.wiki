@@ -198,7 +198,7 @@ https://realpython.com/command-line-interfaces-python-argparse/
 https://docs.python.org/3/library/argparse.html
 
 ## pathlib
-pathlib is a relatively new standard library that replaces old methods of handling file and directory paths in Python. Core to the pathlib library are Path objects, which represent the full path to a file or directory. Relative paths are parsed according to the user's own path system -- i.e. PosixPath vs WindowsPath. 
+pathlib is a relatively new standard library that replaces old methods of handling file and directory paths in Python. Core to the pathlib library are `Path` objects, which represent the full path to a file or directory. Relative paths are parsed according to the user's own path system -- i.e. `PosixPath` vs `WindowsPath`. 
 
 ```
 import pathlib

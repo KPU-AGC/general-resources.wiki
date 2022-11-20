@@ -12,4 +12,4 @@
 * Bash
   * [Biostar Handbook](https://www.biostarhandbook.com/)
 * Python
-  * [rosalind.info](https://rosalind.info/problems/locations/)
+  * [Rosalind](https://rosalind.info/problems/locations/)

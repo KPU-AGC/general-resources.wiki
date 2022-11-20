@@ -1,5 +1,7 @@
 This document is intended to provide naming conventions for data files.
 
+## Table of Contents
+
 ## Data File Naming Guidelines
 A couple of important guidelines: 
 1. Data file names should be consistent within a project.

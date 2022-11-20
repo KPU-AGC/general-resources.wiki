@@ -1,5 +1,4 @@
-## Introduction
-This document is intended to provide the guidelines for working on lab scripts using GitHub. 
+**This document is intended to provide the guidelines for working on lab scripts using GitHub.**
 
 ## Table of Contents
 * [Repositories and Organization](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub-(draft)#repositories-and-organization)

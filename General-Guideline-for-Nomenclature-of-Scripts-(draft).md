@@ -4,11 +4,12 @@ This document is intended to provide the naming conventions for scripts.
 ## Table of Contents
 * [File Extensions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#file-extensions)
 * [Script Naming Conventions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#script-naming-conventions)
-* [Lowercase, underscores](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#lowercase-underscores)
-* [No periods](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#no-periods)
+  * [Descriptive Naming](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#descriptive-naming)
+  * [Lowercase, underscores](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#lowercase-underscores)
+  * [No periods](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#no-periods)
 * [Protected Names and Descriptions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#protected-names-and-descriptions)
-* [batch](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#batch)
-* [summary](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#summary)
+  * [batch](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#batch)
+  * [summary](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#summary)
 
 ## File Extensions 
 File extensions should be the standard file extensions. Do not output a file with comma-separated values (`.csv`) but expect it to be treated as a `FASTA` file. 
@@ -26,7 +27,7 @@ magic.py
 test.py 
 ```
 
-## Lowercase, underscores
+### Lowercase, underscores
 Scripts should be written in all lowercase with underscores for readability. These conventions are also meant to maximize consistency, and therefore predictability. Additionally, in Python, scripts cannot be imported as modules unless their names only include lower/uppercase letters or underscores.
 ```
 # Correct
@@ -39,7 +40,7 @@ pYtHoN_fIlE.py
 PYTHON_FILE.py
 ```
 
-## No periods
+### No periods
 Scripts should not include periods. These are generally reserved for intermediate output files.
 ```
 # Correct 

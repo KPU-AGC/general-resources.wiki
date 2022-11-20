@@ -2,16 +2,16 @@
 This document is intended to provide the guidelines for writing scripts intended for use in the lab.
 
 ## Table of Contents
-* [Python Versions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#python-versions)
-* [Commonly Used Modules](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#commonly-used-modules)
-* [Don't Be Too Clever; Focus on Readability](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#dont-be-too-clever-focus-on-readability)
-* [Docstrings](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#docstrings)
-* [Guidelines for Commenting](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#guidelines-for-commenting)
-* [Functions, Type Hints, and Returns](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#functions-type-hints-and-returns)
-* [Importing](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#importing)
-* [Guidelines for Handling Exceptions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#guidelines-for-handling-exceptions)
-* [`argparse`](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#argparse)
-* [`pathlib`](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing#pathlib)
+* [Python Versions](#python-versions)
+* [Commonly Used Modules](#commonly-used-modules)
+* [Don't Be Too Clever; Focus on Readability](#dont-be-too-clever-focus-on-readability)
+* [Docstrings](#docstrings)
+* [Guidelines for Commenting](#guidelines-for-commenting)
+* [Functions, Type Hints, and Returns](#functions-type-hints-and-returns)
+* [Importing](#importing)
+* [Guidelines for Handling Exceptions](#guidelines-for-handling-exceptions)
+* [`argparse`](#argparse)
+* [`pathlib`](#pathlib)
 
 ## Python Versions
 The target version of Python that we develop for the latest version of 3.11. This version of python includes improved error messages and reporting. In the cases of exceptions or errors, there is an underline to notate the location in the code line where the error occurred. 

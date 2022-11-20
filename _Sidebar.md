@@ -10,5 +10,5 @@
 
 
 **Useful Links**
-* [The Biostar Handbook](https://www.biostarhandbook.com/)
-* [rosalind.info](https://rosalind.info/problems/locations/)
+* Bioninformatics with Scripts [The Biostar Handbook](https://www.biostarhandbook.com/)
+* Python Bioinformatics [rosalind.info](https://rosalind.info/problems/locations/)

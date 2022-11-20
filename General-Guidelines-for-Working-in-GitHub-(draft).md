@@ -1,10 +1,10 @@
 **This document is intended to provide the guidelines for working on lab scripts using GitHub.**
 
 ## Table of Contents
-* [Repositories and Organization](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub-(draft)#repositories-and-organization)
-* [Commits Management](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub-(draft)#commits-management)
-* [Branch Management](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub-(draft)#branch-management)
-* [Handling Pull Requests](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub-(draft)#branch-management)
+* [Repositories and Organization](#repositories-and-organization)
+* [Commits Management](#commits-management)
+* [Branch Management](#branch-management)
+* [Handling Pull Requests](#branch-management)
 
 
 ## Repositories and Organization

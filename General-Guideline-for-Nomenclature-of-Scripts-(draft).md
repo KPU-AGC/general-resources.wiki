@@ -1,6 +1,5 @@
 ## Introduction
 This document is intended to provide the naming conventions for scripts. 
-Nomenclature-of-Scripts-%28draft%29-%28draft%29
 
 ## Table of Contents
 * [File Extensions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts-%28draft%29#file-extensions)
@@ -61,7 +60,7 @@ e.g., batch_BiSearch.py performs BiSearch Primer design similarly across a list 
 This specifies that many files are imported and summarized.
 
 ## Class, Function, Variable Naming Conventions - Python
-Follow [PEP8](https://peps.python.org/pep-0008/) conventions. Rules for class, function, and variable naming will be listed here for ease of access. Refer to PEP8 for more detail.  
+Follow [`PEP8`](https://peps.python.org/pep-0008/) conventions. Rules for class, function, and variable naming will be listed here for ease of access. Refer to PEP8 for more detail.  
  
 Class names should follow the CapWords convention.  
 Both functions and variables should be lowercase, with underscores for readability. Names can be prefixed with an underscore if the object is for internal use only.

@@ -1,4 +1,5 @@
 - [Wiki home](https://github.com/KPU-AGC/general-scripts/wiki)
+- [Getting Started](https://github.com/KPU-AGC/general-scripts/wiki/Getting-Started)
 
 **General Guides**
 

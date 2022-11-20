@@ -10,6 +10,6 @@
 
 **Useful Links**
 * Bash
-  * [The Biostar Handbook](https://www.biostarhandbook.com/)
+  * [Biostar Handbook](https://www.biostarhandbook.com/)
 * Python
   * [rosalind.info](https://rosalind.info/problems/locations/)

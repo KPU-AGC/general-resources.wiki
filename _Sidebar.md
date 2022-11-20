@@ -7,3 +7,8 @@
 *  [Script Writing](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing-(draft))
 
 * [Working in GitHub](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub-(draft))
+
+
+**Useful Links**
+* [The Biostar Handbook](https://www.biostarhandbook.com/)
+* [rosalind.info](https://rosalind.info/problems/locations/)

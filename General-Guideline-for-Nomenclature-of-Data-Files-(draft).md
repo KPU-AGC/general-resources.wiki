@@ -1,4 +1,4 @@
-**This document is intended to provide naming conventions for data files.**
+This document is intended to provide naming conventions for data files.
 
 ## Data File Naming Guidelines
 A couple of important guidelines: 

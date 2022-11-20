@@ -1,6 +1,15 @@
 ## Introduction
 This document is intended to provide the naming conventions for scripts. 
 
+## Table of Contents
+* [File Extensions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#file-extensions)
+* [Script Naming Conventions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#script-naming-conventions)
+* [Lowercase, underscores](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#lowercase-underscores)
+* [No periods](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#no-periods)
+* [Protected Names and Descriptions](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#protected-names-and-descriptions)
+* [batch](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#batch)
+* [summary](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts#summary)
+
 ## File Extensions 
 File extensions should be the standard file extensions. Do not output a file with comma-separated values (`.csv`) but expect it to be treated as a `FASTA` file. 
 

@@ -8,8 +8,8 @@ This document is intended to provide the naming conventions for scripts.
   * [Lowercase, underscores](#lowercase-underscores)
   * [No periods](#no-periods)
 * [Protected Names and Descriptions](#protected-names-and-descriptions)
-  * [batch](#batch)
-  * [summary](#summary)
+  * [`batch`](#batch)
+  * [`summary`](#summary)
 * [Class, Function, Variable Naming Conventions - Python](#class-function-variable-naming-conventions---python)
 
 ## File Extensions 

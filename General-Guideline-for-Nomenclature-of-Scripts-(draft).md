@@ -10,6 +10,7 @@ This document is intended to provide the naming conventions for scripts.
 * [Protected Names and Descriptions](#protected-names-and-descriptions)
   * [batch](#batch)
   * [summary](#summary)
+* [Class, Function, Variable Naming Conventions - Python](#class-function-variable-naming-conventions---python)
 
 ## File Extensions 
 File extensions should be the standard file extensions. Do not output a file with comma-separated values (`.csv`) but expect it to be treated as a `FASTA` file. 

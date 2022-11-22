@@ -1,6 +1,13 @@
 This document is intended to provide naming conventions for data files.
 
 ## Table of Contents
+* [Date Sorting](#date-sorting)
+* [File Extensions](#file-extensions)
+* [Standardizing File Extension Synonyms](#standardizing-file-extension-synonyms)
+* [Standardizing Tables and Delimited Files](#standardizing-tables-and-delimited-files)
+* [Image Processing](#image-processing-moniques-territory)
+* [Metadata](#metadata)
+* [SeqStudio File Name Format](#seqstudio-file-name-format)
 
 ## Data File Naming Guidelines
 A couple of important guidelines: 
@@ -64,3 +71,6 @@ Sequencing trace files (`.ab1`) and fragment length analysis files (`.fsa`) shou
 * `Sample Name` This property represents the name of the sample.
 * `Sequencing Primer` This property represents the primer used for sequencing or fragment length analysis.
 * `Primer Directionality` This property represents the sequencing primer's direction. Note that although this is somewhat arbitrary, it is recommended that this direction matches the reference sequence if available.
+
+## Changelog
+* 1.0.0 (August 26 2022): Initial draft of document.

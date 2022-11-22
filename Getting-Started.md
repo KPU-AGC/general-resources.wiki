@@ -3,3 +3,4 @@ Welcome to the Bio-Innovation Squad -- the Applied Genomics Centre's team for bi
 
 See the following guides:
 * [Subsystem for Linux](https://github.com/KPU-AGC/general-scripts/wiki/Setting-up-and-using-the-Windows-Subsystem-for-Linux)
+* [Setting up Globus](https://github.com/KPU-AGC/general-scripts/wiki/Globus-Setup-and-Usage)

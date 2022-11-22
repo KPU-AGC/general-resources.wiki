@@ -59,3 +59,6 @@ $ ./globusconnectpersonal -start
 ## Other Online Resources for Globus
 Instructions on how to use Globus: <https://docs.globus.org/how-to/>
 Compute Canada’s documentation on Globus: <https://docs.alliancecan.ca/wiki/Globus>
+
+## Changelog
+* 1.0.0 (August 31 2022): Initial draft of document.

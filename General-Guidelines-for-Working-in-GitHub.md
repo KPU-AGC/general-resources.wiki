@@ -15,7 +15,7 @@ All repositories related to the AGC will be owned by KPU-AGC organization on Git
 
 
 ## Commits Management
-Commits should follow the Conventional Commits style guide. In summary, commit messages should be structured like the following:
+Commits should follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) style guide. In summary, commit messages should be structured like the following:
 ```
 <type>[optional scope]: <description>
  

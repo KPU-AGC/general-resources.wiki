@@ -1,3 +1,3 @@
-Welcome to the kpu-agc-project-scripts wiki!
+Welcome to the KPU AGC General Wiki. 
 
-Here you will find protocols. 
+Procedures and guidelines for general wet and dry lab tasks can be found here. 

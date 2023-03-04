@@ -3,8 +3,8 @@
 
 **General Guides**
 
-* Nomenclature: [Data Files](https://github.com/KPU-AGC/general-resources/wiki/General-Guideline-for-Nomenclature-of-Scripts); [Scripts](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts-(draft))
-*  [Script Writing](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing-(draft))
+* Nomenclature: [Data Files](https://github.com/KPU-AGC/general-resources/wiki/General-Guideline-for-Nomenclature-of-Scripts); [Scripts](https://github.com/KPU-AGC/general-scripts/wiki/General-Guideline-for-Nomenclature-of-Scripts)
+*  [Script Writing](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Script-Writing)
 * [Working in GitHub](https://github.com/KPU-AGC/general-scripts/wiki/General-Guidelines-for-Working-in-GitHub)
 
 

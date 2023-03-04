@@ -1,0 +1,1 @@
+# sanger-sequence-trim.py : pipeline for automated trimming and QC of Sanger sequences (ab1 files from SeqStudio)

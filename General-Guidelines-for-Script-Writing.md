@@ -1,5 +1,4 @@
-## Introduction
-This document is intended to provide the guidelines for writing scripts intended for use in the lab.
+**This document is intended to provide the guidelines for writing scripts intended for use in the lab.**
 
 ## Table of Contents
 * [Python Versions](#python-versions)

@@ -30,7 +30,7 @@ Miscellaneous scripts for dealing with common file types.
 | **batch_reverse_complement.py** | generate reverse complements of several sequences |
 | **convert_gb_fasta.py** | extract .fasta sequences from Genbank files |
 | **generate_sequence.py** | in-silico generation of random DNA sequences |
-| **calc_ta.py** | calculate melting temperatures of several primer sets |
+| **[calc_ta.py](https://github.com/KPU-AGC/general-resources/wiki/calc_Ta.py)** | calculate melting temperatures of several primer sets |
 
 ## sanger-processing
 Scripts related to working with SeqStudio ab1 files.
@@ -39,7 +39,7 @@ Scripts related to working with SeqStudio ab1 files.
 | Script | Description |
 | -------- | -------- |
 | **sanger_qc.py** | automated QC of Sanger sequences |
-| **sanger_sequence_trim.py** | automated trimming of Sanger sequences (SeqStudio ab1 files) |
+| **[sanger_sequence_trim.py](https://github.com/KPU-AGC/general-resources/wiki/sanger-sequence-trim.py)** | automated trimming of Sanger sequences (SeqStudio ab1 files) |
 | **generate_seqstudio_qc.py** | generate SeqStudio QC .csv file from solely the ab1 files (used if the original QC .csv is lost) |
 
 

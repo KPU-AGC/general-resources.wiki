@@ -10,6 +10,7 @@
 
 
 **Useful Links**
+* [AGC Introduction to Bioinformatics](https://erick-samera.gitbook.io/introduction-to-applied-bioinformatics/)
 * Bash
   * [Biostar Handbook](https://www.biostarhandbook.com/)
 * Python

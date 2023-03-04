@@ -1,4 +1,4 @@
-This document is intended to provide naming conventions for data files.
+**This document is intended to provide naming conventions for data files.**
 
 ## Table of Contents
 * [Date Sorting](#date-sorting)

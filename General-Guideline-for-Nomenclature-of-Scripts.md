@@ -1,5 +1,4 @@
-## Introduction
-This document is intended to provide the naming conventions for scripts. 
+**This document is intended to provide the naming conventions for scripts.**
 
 ## Table of Contents
 * [File Extensions](#file-extensions)

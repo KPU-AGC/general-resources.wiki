@@ -37,7 +37,7 @@ Refer to the user guides and documentation for each of these libraries for more 
 The value of working in python is that the language is more readable than others. For transparency, focus on writing with readability in mind. This allows the code to be understood by non-programmers of the lab. We are not programmers; we are data scientists. This is most notable, apparently, with Erick's nested list comprehensions.
 
 This is a worked example showing the difference in readability.
-```
+```python
 # This is a two-dimensional matrix
 matrix = [[0, 1, 2],
           [0, 1, 2],
@@ -46,7 +46,7 @@ matrix = [[0, 1, 2],
 
 There are a few ways to extract each value into a single list. Directly below is an implementation using a for-loop. Notice the readability. It first iterates over each row in the matrix, then for each row, it iterates over each value and adds it to the list of matrix elements.
 
-```
+```python
 # To extract elements with readability, use a for-loop
 matrix_elements = []
 for row in matrix:
@@ -55,7 +55,7 @@ for row in matrix:
 ```
 
 This solution below uses a nested list comprehension. Note that while it efficiently uses just 1 line instead of 4, it may be difficult to decipher what is being performed.
-```
+```python
 # Erick likes this better.
 matrix_elements = [n for row in matrix for n in row]
 ```
@@ -84,14 +84,14 @@ Docstrings do not need to include detailed information on the implementation; th
 Comments should be used judiciously. 
 Comments are not needed when the code itself is self-explanatory. 
 
-```
+```python
 #BAD COMMENT: CODE IS OBVIOUS
 #Creating string bob with value 'Hello'
 bob = 'Hello'
 ```
 
 Comments are not a replacement for terse code and poorly named variables. 
-```
+```python
 #BAD COMMENT: POOR NOMENCLATURE
 #list of people and the number of spoons they own
 x = [
@@ -103,7 +103,7 @@ for i in x:
     #print their name
     print(x[0])
 ```
-```
+```python
 #GOOD: BETTER NOMENCLATURE
 spoons_owned = {
     'Bob': 5,
@@ -126,7 +126,7 @@ Refer to https://realpython.com/python-comments-guide/ for more information; thi
 ## Functions, Type Hints, and Returns
 Whenever a function is created, type hints should be provided for both the parameters and the returned object. Since type hints are used, the docstrings accompanying the function do not necessarily need to specify the types of parameters and returned objects. Note that even if a function does not return anything, it should still have 'return none' for clarity. 
 
-```
+```python
 def example_function(parameter1 : int) -> None: 
     """Prints the supplied parameter"""
     print(str(parameter1))
@@ -135,7 +135,7 @@ def example_function(parameter1 : int) -> None:
 
 ## Importing
 Some of our scripts are intended to be packaged. While dry imports will be resolved when compiled, it is recommended not to perform dry imports to be aware of what methods and classes are actually being imported. 
-```
+```python
 # this is not a dry import; maybe do this when applicable
 from pathlib import Path
 
@@ -143,7 +143,7 @@ from pathlib import Path
 import pathlib
 ```
 It is, however, recognized that there are cases where retaining the module is valuable for clarity. Use your discretion as to what to do best. 
-```
+```python
 # in this case, this method is too broadly named and makes more sense to include the module for clarity
 from csv import writer
 writer(csv_file)
@@ -159,7 +159,7 @@ When raising errors, try to use built-in excceptions rather than custom exceptio
 ## argparse
 For CLI argument handling, use the argparse module. 
 Example of its implementation: 
-```
+```python
 from argparse import ArgumentParser
  
 def parse_args(): 
@@ -198,7 +198,7 @@ https://docs.python.org/3/library/argparse.html
 ## pathlib
 pathlib is a relatively new standard library that replaces old methods of handling file and directory paths in Python. Core to the pathlib library are `Path` objects, which represent the full path to a file or directory. Relative paths are parsed according to the user's own path system -- i.e. `PosixPath` vs `WindowsPath`. 
 
-```
+```python
 import pathlib
 # Creating a Path object
 input_path = pathlib.Path('C:/example_directory/example_item.txt')

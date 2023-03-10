@@ -1,4 +1,4 @@
-## Objective: 
+## Objective
 Prepare a Conda environment to run a bioinformatics pipeline
 
 ## Background
